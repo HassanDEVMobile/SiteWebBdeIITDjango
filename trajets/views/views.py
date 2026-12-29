@@ -5,7 +5,7 @@ from django.http import HttpResponse
 
 #Liste
 def index(request):
-    return HttpResponse("Bienvenue!")
+    return render(request,'trajets/base.html')
 
 #details et reservations 
 def trajet(request,pk):
@@ -22,3 +22,7 @@ def nouveau(request):
 
 def statistiques(request):
     return HttpResponse("Statistiques")
+
+
+
+
