@@ -5,23 +5,23 @@ from django.http import HttpResponse
 
 #Liste
 def index(request):
-    return render(request,'trajets/base.html')
+    return render(request,'trajets/index.html')
 
 #details et reservations 
 def trajet(request,pk):
-    return HttpResponse(f"Bienvenue dans le trajet {pk}")
+    return render(request,'trajets/trajet.html')
 
 
 def modifier(request,pk):
-    return HttpResponse(f"modifier {pk}")
+    return render(request,'trajets/formulaire.html')
 
 
 def nouveau(request):
-    return HttpResponse("Nouveau")
+    return render(request,'trajets/formulaire.html')
 
 
 def statistiques(request):
-    return HttpResponse("Statistiques")
+    return render(request,'trajets/statistiques.html')
 
 
 

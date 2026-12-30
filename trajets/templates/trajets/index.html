@@ -1,0 +1,691 @@
+{% extends 'trajets/base.html' %}
+{% load static %}
+{% block contenu %}
+      <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container">
+        <div class="row gy-5 align-items-center">
+
+          <div class="col-lg-6" data-aos="fade-up">
+            <span class="kicker">Commercial leasing · Pittsburgh since 1987</span>
+            <h1>Trajets à venir</h1>
+            <p class="lead">Keystone represents 212 buildings and 4.2 million square feet across Allegheny County. Tell us the size and the area, and we send every space that fits, vacant or about to be.</p>
+
+            <form action="listings.html" method="get" class="search-bar">
+              <div class="field">
+                <label for="hero-type">Property type</label>
+                <select id="hero-type" name="type">
+                  <option value="office">Office</option>
+                  <option value="retail">Retail</option>
+                  <option value="industrial">Industrial</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hero-area">Submarket</label>
+                <select id="hero-area" name="area">
+                  <option value="downtown">Downtown</option>
+                  <option value="oakland">Oakland</option>
+                  <option value="strip">Strip District</option>
+                  <option value="north-shore">North Shore</option>
+                  <option value="airport">Airport Corridor</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hero-size">Size</label>
+                <select id="hero-size" name="size">
+                  <option value="s">Under 5,000 SF</option>
+                  <option value="m">5,000 – 20,000 SF</option>
+                  <option value="l">20,000 – 50,000 SF</option>
+                  <option value="xl">50,000 SF and up</option>
+                </select>
+              </div>
+              <button type="submit" class="ks-btn"><i class="bi bi-search"></i> Search 186 spaces</button>
+            </form>
+
+            <div class="proof">
+              <div><strong>212</strong><span>buildings represented</span></div>
+              <div><strong>41</strong><span>days, first tour to signed lease</span></div>
+              <div><strong>38</strong><span>brokers on three desks</span></div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="plan">
+              <img src="{% static 'assets/img/real-estate/commercial-1.webp' %}" class="tower" alt="Glass facade of the Ninth Street Exchange office tower">
+              <div class="stack">
+                <div class="stack-head">
+                  <h3>Ninth Street Exchange</h3>
+                  <small>Stacking plan · Nov 16, 2026</small>
+                </div>
+                <div class="floor"><span class="lvl">14</span>
+                  <div class="suites"><span class="s l" style="flex: 100;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">13</span>
+                  <div class="suites"><span class="s l" style="flex: 60;"></span><span class="s l" style="flex: 40;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">12</span>
+                  <div class="suites"><span class="s l" style="flex: 100;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">11</span>
+                  <div class="suites"><span class="s a" style="flex: 100;">Suite 1100 · 18,600 SF</span></div>
+                </div>
+                <div class="floor"><span class="lvl">10</span>
+                  <div class="suites"><span class="s l" style="flex: 45;"></span><span class="s o" style="flex: 30;">1020</span><span class="s l" style="flex: 25;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">09</span>
+                  <div class="suites"><span class="s l" style="flex: 100;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">08</span>
+                  <div class="suites"><span class="s l" style="flex: 35;"></span><span class="s a" style="flex: 25;">820 · 4,650</span><span class="s l" style="flex: 40;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">07</span>
+                  <div class="suites"><span class="s l" style="flex: 100;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">06</span>
+                  <div class="suites"><span class="s l" style="flex: 50;"></span><span class="s l" style="flex: 50;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">05</span>
+                  <div class="suites"><span class="s a" style="flex: 22;">510 · 2,400</span><span class="s l" style="flex: 78;"></span></div>
+                </div>
+                <div class="floor"><span class="lvl">04</span>
+                  <div class="suites"><span class="s l" style="flex: 70;"></span><span class="s o" style="flex: 30;">430</span></div>
+                </div>
+                <div class="floor"><span class="lvl">03</span>
+                  <div class="suites"><span class="s l" style="flex: 63;"></span><span class="s a" style="flex: 37;">305 · 6,900</span></div>
+                </div>
+                <div class="floor ground"><span class="lvl">L</span>
+                  <div class="suites"><span class="s g" style="flex: 100;">Lobby · Retail · Loading</span></div>
+                </div>
+                <div class="legend">
+                  <span><i class="k-a"></i>Available</span>
+                  <span><i class="k-o"></i>Under offer</span>
+                  <span><i class="k-l"></i>Leased</span>
+                </div>
+                <div class="caption">
+                  <span><strong>4 suites</strong> available, 2,400 to 18,600 SF</span>
+                  <a href="property-details.html">Open the building <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Space Types Section -->
+    <section id="space-types" class="space-types section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Three desks</h2>
+        <div><span>One broker for every kind of</span> <span class="description-title">space</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row g-0 types-grid">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="type-cell">
+              <img src="{% static 'assets/img/real-estate/commercial-5.webp' %}" alt="Common hall of a modern business center">
+              <div class="body">
+                <div class="top"><span class="idx">01</span><i class="bi bi-buildings"></i></div>
+                <h3>Office</h3>
+                <dl>
+                  <div>
+                    <dt>Available</dt>
+                    <dd>94 suites</dd>
+                  </div>
+                  <div>
+                    <dt>Asking</dt>
+                    <dd>$24 – $38 / SF / yr, full service</dd>
+                  </div>
+                </dl>
+                <p>Class A towers Downtown, medical and lab-ready floors in Oakland, brick loft suites in the Strip District.</p>
+                <a href="listings.html" class="more">Browse office space <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="type-cell">
+              <img src="{% static 'assets/img/real-estate/commercial-9.webp' %}" alt="Main street with brick buildings and ground-floor shops">
+              <div class="body">
+                <div class="top"><span class="idx">02</span><i class="bi bi-shop"></i></div>
+                <h3>Retail</h3>
+                <dl>
+                  <div>
+                    <dt>Available</dt>
+                    <dd>41 units</dd>
+                  </div>
+                  <div>
+                    <dt>Asking</dt>
+                    <dd>$22 – $48 / SF / yr, NNN</dd>
+                  </div>
+                </dl>
+                <p>Street-level frontage in Shadyside and Lawrenceville, arcade units Downtown and pad sites on Route 19.</p>
+                <a href="listings.html" class="more">Browse retail space <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="type-cell">
+              <img src="{% static 'assets/img/real-estate/commercial-11.webp' %}" alt="White pallet racking in a bright warehouse">
+              <div class="body">
+                <div class="top"><span class="idx">03</span><i class="bi bi-box-seam"></i></div>
+                <h3>Industrial</h3>
+                <dl>
+                  <div>
+                    <dt>Available</dt>
+                    <dd>51 bays</dd>
+                  </div>
+                  <div>
+                    <dt>Asking</dt>
+                    <dd>$6.25 – $9.50 / SF / yr, NNN</dd>
+                  </div>
+                </dl>
+                <p>Distribution and flex buildings along the Parkway West, Route 28 and the Airport Corridor, 24 to 36 ft clear.</p>
+                <a href="listings.html" class="more">Browse industrial space <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Space Types Section -->
+
+    <!-- Featured Listings Section -->
+    <section id="featured-listings" class="featured-listings section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Leasing now</h2>
+        <div><span>Five spaces worth touring this</span> <span class="description-title">month</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <article class="feature">
+              <div class="photo">
+                <img src="{% static 'assets/img/real-estate/commercial-10.webp' %}" alt="Empty steel-frame warehouse with roll-up doors">
+                <span class="ks-chip"><span class="st">Industrial</span><span>Bay C</span><span>Available now</span></span>
+              </div>
+              <div class="body">
+                <div class="title-row">
+                  <div>
+                    <h3>Parkway West Logistics</h3>
+                    <p class="addr"><i class="bi bi-geo-alt"></i> 1800 Steubenville Pike · Airport Corridor</p>
+                  </div>
+                  <div class="rate"><strong>$7.25</strong><span>/ SF / yr NNN</span></div>
+                </div>
+                <div class="specs">
+                  <div><span>Size</span><strong>84,000 SF</strong></div>
+                  <div><span>Clear height</span><strong>32 ft</strong></div>
+                  <div><span>Dock doors</span><strong>12</strong></div>
+                  <div><span>Drive-ins</span><strong>2</strong></div>
+                  <div><span>Trailer stalls</span><strong>40</strong></div>
+                </div>
+                <p>A 2019 cross-dock building eight minutes from I-376, with ESFR sprinklers, 2,000-amp service and a 4,500 SF office already built out. Divisible to 42,000 SF.</p>
+                <a href="property-details.html" class="ks-btn">View the listing <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="listing-list">
+              <a href="property-details.html" class="listing-row">
+                <img src="{% static 'assets/img/real-estate/commercial-4.webp' %}" alt="Empty loft office with brick wall and pendant lights">
+                <div class="info">
+                  <span class="ks-chip"><span class="st">Office</span><span>Ste 300</span><span>Jan 2027</span></span>
+                  <h4>Ironworks Lofts</h4>
+                  <p class="addr">2100 Smallman St · Strip District</p>
+                  <p class="spec">6,200 SF · exposed brick · 14 ft ceilings</p>
+                </div>
+                <div class="rate"><strong>$27.00</strong><span>/ SF / yr</span></div>
+              </a>
+              <a href="property-details.html" class="listing-row">
+                <img src="{% static 'assets/img/real-estate/commercial-7.webp' %}" alt="Glazed ground-floor retail frontage">
+                <div class="info">
+                  <span class="ks-chip"><span class="st">Retail</span><span>Unit 5520</span><span>Now</span></span>
+                  <h4>Walnut Street Frontage</h4>
+                  <p class="addr">5520 Walnut St · Shadyside</p>
+                  <p class="spec">2,150 SF · 38 ft of glass · corner</p>
+                </div>
+                <div class="rate"><strong>$46.00</strong><span>/ SF / yr</span></div>
+              </a>
+              <a href="property-details.html" class="listing-row">
+                <img src="{% static 'assets/img/real-estate/commercial-3.webp' %}" alt="Empty white office suite with windows">
+                <div class="info">
+                  <span class="ks-chip"><span class="st">Office</span><span>Ste 410</span><span>Now</span></span>
+                  <h4>Forbes &amp; Craig</h4>
+                  <p class="addr">4400 Forbes Ave · Oakland</p>
+                  <p class="spec">3,850 SF · 11 offices · lab-ready</p>
+                </div>
+                <div class="rate"><strong>$29.75</strong><span>/ SF / yr</span></div>
+              </a>
+              <a href="property-details.html" class="listing-row">
+                <img src="{% static 'assets/img/real-estate/commercial-12.webp' %}" alt="Industrial loading dock with closed bay doors">
+                <div class="info">
+                  <span class="ks-chip"><span class="st">Industrial</span><span>Bldg 2</span><span>Apr 2027</span></span>
+                  <h4>Chartiers Distribution</h4>
+                  <p class="addr">Chartiers Ave · McKees Rocks</p>
+                  <p class="spec">46,500 SF · 28 ft clear · 8 docks</p>
+                </div>
+                <div class="rate"><strong>$6.90</strong><span>/ SF / yr</span></div>
+              </a>
+              <a href="listings.html" class="all-link">All 186 available spaces <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Featured Listings Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section dark-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>By the numbers</h2>
+        <div><span>Measured every quarter, published in</span> <span class="description-title">full</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+        <div class="stats-band">
+          <div class="stat">
+            <span class="num"><span data-purecounter-start="0" data-purecounter-end="4.2" data-purecounter-decimals="1" data-purecounter-duration="1" class="purecounter"></span>M</span>
+            <span class="label">Square feet represented</span>
+            <p>Office, retail and industrial, across 212 buildings in Allegheny, Butler and Westmoreland counties.</p>
+          </div>
+          <div class="stat">
+            <span class="num"><span data-purecounter-start="0" data-purecounter-end="640" data-purecounter-duration="1" class="purecounter"></span></span>
+            <span class="label">Leases signed in 2025</span>
+            <p>From a 900 SF dental suite in Oakland to a 120,000 SF port warehouse in Leetsdale.</p>
+          </div>
+          <div class="stat">
+            <span class="num"><span data-purecounter-start="0" data-purecounter-end="41" data-purecounter-duration="1" class="purecounter"></span> days</span>
+            <span class="label">First tour to signed lease</span>
+            <p>Our 2025 average, against a Pittsburgh market average of 74 days for deals under 20,000 SF.</p>
+          </div>
+          <div class="stat">
+            <span class="num"><span data-purecounter-start="0" data-purecounter-end="94" data-purecounter-duration="1" class="purecounter"></span>%</span>
+            <span class="label">Tenants who renew with us</span>
+            <p>Measured across every lease we placed that came up for renewal between 2021 and 2025.</p>
+          </div>
+        </div>
+        <p class="as-of">Figures as of September 30, 2026. Market averages from the Keystone Q3 2026 Pittsburgh report.</p>
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Who we are</h2>
+        <div><span>Independent, local and commercial</span> <span class="description-title">only</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-5 align-items-start">
+
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="photo">
+              <img src="{% static 'assets/img/real-estate/commercial-6.webp' %}" class="img-fluid" alt="Office building lobby with wood panels and tall windows">
+              <div class="since"><strong>1987</strong><span>Founded in the Strip District</span></div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+            <p class="lead">Keystone is an independent brokerage that does one thing: it leases commercial space in western Pennsylvania. We are not a national platform, and we do not sell houses.</p>
+            <p>Margaret Kowalski opened the firm in 1987 with two desks above a produce warehouse on Smallman Street. Today 38 brokers work from the same building, split into an office desk, a retail desk and an industrial desk, so the person who tours you through a warehouse has toured a hundred others like it. Every Monday we publish the availability schedule for all 212 buildings we represent, vacant suites and ones coming free.</p>
+
+            <dl class="credentials">
+              <div>
+                <dt>Ownership</dt>
+                <dd>Employee-owned by 11 principals</dd>
+              </div>
+              <div>
+                <dt>Designations</dt>
+                <dd>14 CCIM and 9 SIOR brokers</dd>
+              </div>
+              <div>
+                <dt>Memberships</dt>
+                <dd>BOMA Pittsburgh, NAIOP Pittsburgh, ICSC</dd>
+              </div>
+              <div>
+                <dt>Licensed in</dt>
+                <dd>Pennsylvania, Ohio and West Virginia</dd>
+              </div>
+            </dl>
+
+            <div class="actions">
+              <a href="about.html" class="ks-btn">Our story <i class="bi bi-arrow-right"></i></a>
+              <a href="brokers.html" class="ks-btn ks-btn-ghost">Meet the brokers</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>What we do</h2>
+        <div><span>Five services, one fee</span> <span class="description-title">schedule</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="svc-table">
+          <a href="service-details.html" class="svc-row" data-aos="fade-up" data-aos-delay="100">
+            <span class="num">01</span>
+            <h3>Tenant representation</h3>
+            <p>We search, shortlist, tour and negotiate for the occupier. The landlord pays the fee.</p>
+            <span class="meta">Office · Retail · Industrial</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+          <a href="service-details.html" class="svc-row" data-aos="fade-up" data-aos-delay="150">
+            <span class="num">02</span>
+            <h3>Landlord leasing</h3>
+            <p>Marketing, tours and lease negotiation for owners, with the vacancy on the Monday schedule from day one.</p>
+            <span class="meta">212 buildings</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+          <a href="service-details.html" class="svc-row" data-aos="fade-up" data-aos-delay="200">
+            <span class="num">03</span>
+            <h3>Industrial site selection</h3>
+            <p>Clear heights, power, dock counts and drive times compared side by side for distribution and manufacturing users.</p>
+            <span class="meta">51 bays listed</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+          <a href="service-details.html" class="svc-row" data-aos="fade-up" data-aos-delay="250">
+            <span class="num">04</span>
+            <h3>Retail placement</h3>
+            <p>Frontage, co-tenancy and foot-traffic counts for operators opening their first or fortieth location.</p>
+            <span class="meta">41 units listed</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+          <a href="service-details.html" class="svc-row" data-aos="fade-up" data-aos-delay="300">
+            <span class="num">05</span>
+            <h3>Renewals and restructuring</h3>
+            <p>We benchmark your current rent against signed comparables 18 months before expiry, then negotiate.</p>
+            <span class="meta">Avg. saving 11%</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Markets Section -->
+    <section id="markets" class="markets section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Market report</h2>
+        <div><span>What space costs in</span> <span class="description-title">Pittsburgh</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="report-note">
+              <span class="edition">Q3 2026 · Edition 156</span>
+              <p>Availability and asking rents for the six submarkets where we sign the most leases. Downtown office availability is near its 2024 peak, which means tenants renewing in 2027 have more leverage than they think.</p>
+              <ul>
+                <li><i class="bi bi-check2"></i> Published every quarter since 1987</li>
+                <li><i class="bi bi-check2"></i> Built from 640 leases we signed last year</li>
+                <li><i class="bi bi-check2"></i> Free to tenants and owners</li>
+              </ul>
+              <a href="contact.html" class="ks-btn ks-btn-ghost">Request the full report</a>
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+            <div class="table-responsive">
+              <table class="market-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Submarket</th>
+                    <th scope="col">Type</th>
+                    <th scope="col">Inventory</th>
+                    <th scope="col">Availability</th>
+                    <th scope="col">Avg. asking / SF / yr</th>
+                    <th scope="col">Our listings</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Downtown</th>
+                    <td><span class="type">Office</span></td>
+                    <td>24.6M SF</td>
+                    <td>
+                      <div class="bar"><span style="width: 79%;"></span></div><b>19.8%</b>
+                    </td>
+                    <td>$29.40</td>
+                    <td>38</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Oakland</th>
+                    <td><span class="type">Office</span></td>
+                    <td>6.1M SF</td>
+                    <td>
+                      <div class="bar"><span style="width: 38%;"></span></div><b>9.6%</b>
+                    </td>
+                    <td>$31.10</td>
+                    <td>17</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Strip District</th>
+                    <td><span class="type">Office</span></td>
+                    <td>3.4M SF</td>
+                    <td>
+                      <div class="bar"><span style="width: 50%;"></span></div><b>12.4%</b>
+                    </td>
+                    <td>$28.70</td>
+                    <td>14</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">North Shore</th>
+                    <td><span class="type">Office</span></td>
+                    <td>4.8M SF</td>
+                    <td>
+                      <div class="bar"><span style="width: 56%;"></span></div><b>14.1%</b>
+                    </td>
+                    <td>$27.90</td>
+                    <td>11</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Shadyside &amp; East End</th>
+                    <td><span class="type">Retail</span></td>
+                    <td>2.9M SF</td>
+                    <td>
+                      <div class="bar"><span style="width: 25%;"></span></div><b>6.2%</b>
+                    </td>
+                    <td>$41.00</td>
+                    <td>19</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Airport Corridor</th>
+                    <td><span class="type">Industrial</span></td>
+                    <td>31.5M SF</td>
+                    <td>
+                      <div class="bar"><span style="width: 20%;"></span></div><b>5.1%</b>
+                    </td>
+                    <td>$7.10</td>
+                    <td>22</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="footnote">Office rents are full service; retail and industrial rents are triple net. Source: Keystone research, September 30, 2026.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Markets Section -->
+
+    <!-- Brokers Section -->
+    <section id="brokers" class="brokers section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>The desks</h2>
+        <div><span>Call the broker, not a</span> <span class="description-title">switchboard</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="broker">
+              <a href="broker-profile.html" class="photo">
+                <img src="{% static 'assets/img/person/professional-m-1.webp' %}" alt="Portrait of Daniel Okafor">
+                <span class="desk">Office desk</span>
+              </a>
+              <h4><a href="broker-profile.html">Daniel Okafor</a></h4>
+              <span class="role">Senior Vice President</span>
+              <p>Downtown and Oakland office, 22 years</p>
+              <a href="tel:412-555-0121" class="phone"><i class="bi bi-telephone"></i> (412) 555-0121</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="broker">
+              <a href="broker-profile.html" class="photo">
+                <img src="{% static 'assets/img/person/professional-f-1.webp' %}" alt="Portrait of Renee Castellano">
+                <span class="desk">Retail desk</span>
+              </a>
+              <h4><a href="broker-profile.html">Renee Castellano</a></h4>
+              <span class="role">Principal</span>
+              <p>Street retail and restaurant sites, 17 years</p>
+              <a href="tel:412-555-0134" class="phone"><i class="bi bi-telephone"></i> (412) 555-0134</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="broker">
+              <a href="broker-profile.html" class="photo">
+                <img src="{% static 'assets/img/person/professional-m-2.webp' %}" alt="Portrait of Marcus Hale">
+                <span class="desk">Industrial desk</span>
+              </a>
+              <h4><a href="broker-profile.html">Marcus Hale</a></h4>
+              <span class="role">Principal, SIOR</span>
+              <p>Distribution and flex buildings, 19 years</p>
+              <a href="tel:412-555-0156" class="phone"><i class="bi bi-telephone"></i> (412) 555-0156</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="broker">
+              <a href="broker-profile.html" class="photo">
+                <img src="{% static 'assets/img/person/professional-f-2.webp' %}" alt="Portrait of Priya Raman">
+                <span class="desk">Office desk</span>
+              </a>
+              <h4><a href="broker-profile.html">Priya Raman</a></h4>
+              <span class="role">Vice President, CCIM</span>
+              <p>Medical and lab suites in the East End, 11 years</p>
+              <a href="tel:412-555-0168" class="phone"><i class="bi bi-telephone"></i> (412) 555-0168</a>
+            </div>
+          </div>
+        </div>
+        <div class="more" data-aos="fade-up">
+          <span>Plus 34 more brokers across the three desks.</span>
+          <a href="brokers.html" class="ks-btn ks-btn-ghost">See every broker</a>
+        </div>
+      </div>
+
+    </section><!-- /Brokers Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Signed leases</h2>
+        <div><span>What our tenants say</span> <span class="description-title">afterwards</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-5">
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <figure class="quote-main">
+              <i class="bi bi-quote"></i>
+              <blockquote>We needed 80,000 square feet with twelve docks inside thirty minutes of the airport, and we needed it before our old lease ran out in March. Marcus had three buildings on the table in a week and the lease signed in five.</blockquote>
+              <figcaption>
+                <img src="{% static 'assets/img/person/person-m-4.webp' %}" alt="Portrait of Gregory Mallon">
+                <div>
+                  <strong>Gregory Mallon</strong>
+                  <span>Chief Operating Officer, Allegheny Freight Partners</span>
+                </div>
+              </figcaption>
+              <span class="ks-chip"><span class="st">Signed</span><span>84,000 SF</span><span>7-year term</span></span>
+            </figure>
+          </div>
+
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <figure class="quote-small">
+              <blockquote>Priya knew which Oakland buildings could carry our X-ray shielding before we toured a single one. We moved in on the date she promised.</blockquote>
+              <figcaption>
+                <img src="{% static 'assets/img/person/person-f-6.webp' %}" alt="Portrait of Dr. Alicia Ferraro">
+                <div><strong>Dr. Alicia Ferraro</strong><span>Practice Director, Three Rivers Dental Group</span></div>
+              </figcaption>
+            </figure>
+            <figure class="quote-small">
+              <blockquote>Renee walked Butler Street with us at seven in the morning to count foot traffic. Our second bakery opened on the corner she picked.</blockquote>
+              <figcaption>
+                <img src="{% static 'assets/img/person/person-m-9.webp' %}" alt="Portrait of Kevin Ruiz">
+                <div><strong>Kevin Ruiz</strong><span>Owner, Ruiz Brothers Bakery</span></div>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+
+        <div class="clients" data-aos="fade-up">
+          <span class="label">Tenants and owners we have represented</span>
+          <div class="logos">
+            <img src="{% static 'assets/img/clients/clients-2.webp' %}" alt="Client logo">
+            <img src="{% static 'assets/img/clients/clients-4.webp' %}" alt="Client logo">
+            <img src="{% static 'assets/img/clients/clients-7.webp' %}" alt="Client logo">
+            <img src="{% static 'assets/img/clients/clients-9.webp' %}" alt="Client logo">
+            <img src="{% static 'assets/img/clients/clients-11.webp' %}" alt="Client logo">
+            <img src="{% static 'assets/img/clients/clients-14.webp' %}" alt="Client logo">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Cta Section -->
+    <section id="cta" class="cta section brick">
+
+      <div class="container">
+        <div class="row g-0 align-items-stretch cta-wrap">
+          <div class="col-lg-7" data-aos="fade-up">
+            <div class="text">
+              <span class="kicker">The Monday schedule</span>
+              <h2>Tell us the size and the street. We send every space that fits by Friday.</h2>
+              <p>A broker from the right desk calls you within one business day, then emails a shortlist with floor plans, rents and the dates each space comes free.</p>
+              <div class="actions">
+                <a href="contact.html" class="ks-btn">Brief a broker <i class="bi bi-arrow-right"></i></a>
+                <a href="tel:412-555-0147" class="phone"><i class="bi bi-telephone"></i> (412) 555-0147</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="150">
+            <img src="{% static 'assets/img/real-estate/showcase-12.webp' %}" alt="Aerial view of a logistics warehouse yard with trucks">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Cta Section -->
+{% endblock contenu %}
+  
